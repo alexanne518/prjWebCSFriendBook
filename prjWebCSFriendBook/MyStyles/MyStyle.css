@@ -1,0 +1,231 @@
+﻿
+.container {
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-box {
+    display: flex;
+    background: white;
+    width: 950px;
+    height: 550px;
+    overflow: hidden;
+}
+
+.left-panel-login {
+    flex: 1.4;
+    position: relative;
+    overflow: hidden;
+    background: #f3f3f3;
+}
+
+.left-panel-login .left-img-login {
+    width: 100%;
+    height: 100%;
+}
+
+
+.right-panel-login {
+    flex: 1;
+    padding: 40px;
+}
+
+h2 {
+    text-align: left;
+    color: red;
+    margin-bottom: 30px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+input[type=text], input[type=password] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.login-btn {
+    width: 100%;
+    background-color: red;
+    color: white;
+    border-block-width: 1px;
+    padding: 12px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+hr {
+    margin-top: 20px;
+}
+
+.footer-text {
+    text-align: center;
+    margin-top: 10px;
+    font-size: 12px;
+}
+
+.footer-text a {
+    color: black;
+    text-decoration: none;
+}
+
+.grayText {
+    color: gray;
+}
+
+    /*home*/
+
+.main-container {
+    display: flex;
+    width: 100%;
+    max-width: 1748px;
+    height: 768px;
+    margin: 0 auto;
+}
+
+
+.left-panel {
+    width: 50%;
+    background: url('../MyImages/LL_left_bg.jpg') no-repeat center center;
+    background-size: cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding-left: 80px;
+    padding-top: 30px;
+    position: relative;
+    position: relative;
+    border: 6px solid white;
+    box-sizing: border-box;
+}
+
+.left-content {
+    text-align: left;
+    max-width: 400px;
+}
+
+.left-content img {
+    width: 180px;
+    margin-bottom: 10px;
+}
+
+.left-content h1 {
+    font-size: 40px;
+    color: #fff;
+    margin: 10px 0;
+}
+
+.left-content p {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.left-content .phone {
+    color: #ff0000;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.btn-start {
+    background-color: #ff0000;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+    margin-top: 20px;
+    border-radius: 4px;
+}
+
+
+
+.center-logo {
+    position: absolute;
+    top: 60%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 5;
+    background-color: white;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.center-logo img {
+    width: 120px;
+    height: auto;
+    border-radius: 50%;
+}
+
+
+.right-panel {
+    width: 50%;
+    background: url('../MyImages/LL_right_bg.jpg') no-repeat center center;
+    background-size: cover;
+    color: white;
+    text-align: center;
+    padding: 100px 50px;
+    position: relative;
+    position: relative;
+    border: 6px solid white;
+    box-sizing: border-box;
+}
+
+.right-panel h1 {
+    font-size: 40px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.right-panel p {
+    font-size: 18px;
+    color: white;
+    max-width: 500px;
+    margin: 0 auto 20px;
+    line-height: 1.5;
+}
+
+.btn-signup,
+.btn-login {
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+    margin: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn-signup {
+    background-color: #ff0000;
+    color: white;
+}
+
+.btn-login {
+    background-color: white;
+    color: #ff0000;
+    font-weight: bold;
+}
+
+
+.social-icons {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    background-color: white;
+    padding: 10px;
+}
+
+.social-icons img {
+    width: 28px;
+    margin: 0 6px;
+}
+
+
+/*registration*/
+/*ima just use the login css*/
+
